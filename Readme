@@ -1,0 +1,49 @@
+# 📩 AI-Powered WhatsApp Message Notification Route
+
+## Overview
+
+The AI-Powered WhatsApp Message Notification Router is designed to intelligently manage incoming WhatsApp notifications by determining whether each message deserves immediate attention, can be delivered later in a notification digest, or should be muted altogether.
+
+Unlike traditional notification systems that treat every message equally, this project makes **personalized routing decisions** by understanding the user's notification preferences, previous interactions, conversation context, business relationships, and message content.
+
+The system supports **multimodal messages**, including:
+
+* 💬 Text messages
+* 🖼️ Image posters and screenshots (OCR)
+* 🎤 Voice notes (Speech-to-Text)
+
+By combining retrieval-augmented reasoning, multimodal AI, user behavior analytics, and rule-based safety checks, the system minimizes notification fatigue while ensuring that important messages are never missed.
+
+## Key Features
+
+* Personalized notification routing
+* Multimodal message understanding
+* OCR for image-based messages
+* Speech-to-text transcription for voice notes
+* Historical message retrieval for evidence-based decisions
+* Spam and scam detection
+* Business account trust evaluation
+* User behavior and interaction analysis
+* Confidence scoring for every prediction
+* Automatic generation of the required `output.csv`
+
+## Technologies
+
+* Python
+* Pandas
+* Sentence Transformers
+* FAISS
+* EasyOCR
+* OpenAI Whisper
+* Scikit-learn
+* Large Language Models (LLMs)
+
+## Output
+
+For every incoming WhatsApp message, the system predicts:
+
+* **Action:** Notify, Digest, or Mute
+* **Message Type**
+* **Reason**
+* **Confidence Score**
+* **Evidence Message IDs**
